@@ -12,4 +12,4 @@ python -c "from pathlib import Path; import hashlib; print(hashlib.sha256(Path('
 
 학습에 사용한 파일 SHA-256: `388eff679557d08ac19f463d025de5e0b4adc482537c8456d19934d78621fd47`. 원본 1,338행, 결측 0, 완전 중복 1행이다. 헤더는 `age,sex,bmi,children,smoker,region,charges`다. 원본 파일은 재배포 조건을 단정하지 않기 위해 공개 저장소에서 제외한다(`.gitignore`).
 
-열 정의: [CRAN `insurance` 문서](https://search.r-project.org/CRAN/refmans/PPtreeregViz/html/insurance.html). `charges`는 건강보험에 청구된 의료비로, 보험 가입에 내는 보험료가 아니다.
+열 정의: [CRAN `insurance` 문서](https://search.r-project.org/CRAN/refmans/PPtreeregViz/html/insurance.html). `charges`는 건강보험에 청구된 의료비로, 보험 가입에 내는 보험료가 아니다. 
