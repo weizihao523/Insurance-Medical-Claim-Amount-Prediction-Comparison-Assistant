@@ -1,4 +1,4 @@
-"""Feature 1: predict the amount for one profile."""
+"""Feature 1: predict the amount for one profile. """
 from service import money, read_profile
 
 
