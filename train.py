@@ -1,4 +1,4 @@
-"""Train and evaluate a regression pipeline; no interactive application code."""
+"""Train and evaluate a regression pipeline; no interactive application code. """
 import argparse
 import hashlib
 import json
