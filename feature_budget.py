@@ -1,4 +1,4 @@
-"""Feature 3: compare an estimated charge to the user's hypothetical budget."""
+"""Feature 3: compare an estimated charge to the user's hypothetical budget. """
 from service import money, read_number, read_profile
 
 
