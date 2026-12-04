@@ -1,4 +1,4 @@
-"""Rebuild the two report figures (optional visualization dependencies)."""
+"""Rebuild the two report figures (optional visualization dependencies). """
 import argparse
 from pathlib import Path
 
