@@ -1,4 +1,4 @@
-"""Run the Korean-language insurance charge CLI using the saved model."""
+"""Run the Korean-language insurance charge CLI using the saved model. """
 import argparse
 from importlib import import_module
 from pathlib import Path
