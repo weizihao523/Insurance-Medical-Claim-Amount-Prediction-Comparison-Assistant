@@ -1,4 +1,4 @@
-"""Column names and CLI vocabulary shared by training and prediction."""
+"""Column names and CLI vocabulary shared by training and prediction. """
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
