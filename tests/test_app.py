@@ -1,4 +1,4 @@
-"""Smoke tests for the real joblib pipeline and CLI behavior."""
+"""Smoke tests for the real joblib pipeline and CLI behavior. """
 import contextlib
 import io
 import json
