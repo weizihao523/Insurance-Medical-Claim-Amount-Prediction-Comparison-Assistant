@@ -87,8 +87,4 @@ insurance-cost-cli/
 - `artifacts/metrics.json`: CV 점수, 최적 파라미터, 테스트 오차, 하위 집단 점수, 원본 해시 및 학습 버전 정보.
 - `tests/test_app.py`: 저장 모델, 메뉴 3개, 입력 오류·재입력, 누락 모델, EOF 등 7개 자동 검증.
 
-## 5. 공개 저장소와 제출
-
-[제출·Copilot 실습 안내](docs/SUBMISSION_GUIDE.md)에 기능별 커밋·푸시 절차, 확인 명령, Copilot 프롬프트와 작업 기록 예시가 있다. 세 기능을 하나의 커밋으로 올리지 않는다. 실제 공개 GitHub 주소가 생기면 Word 표지의 URL·학번·이름·제출일을 채우고, 본인이 수행한 Copilot 작업만 기록한 뒤 LMS에 제출한다. 개인정보가 들어간 Word 보고서는 공개 저장소가 아니라 LMS에 제출한다.
-
 데이터 출처: [Medical Cost Personal Datasets (Kaggle)](https://www.kaggle.com/datasets/mirichoi0218/insurance), [CRAN 데이터 설명](https://search.r-project.org/CRAN/refmans/PPtreeregViz/html/insurance.html), [공개 CSV 참고본](https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/insurance.csv).
