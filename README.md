@@ -1,4 +1,3 @@
-# Insurance-Medical-Claim-Amount-Prediction-Comparison-Assistant
 # 보험 의료 청구액 예측·비교 도우미
 
 나이·성별·BMI·보험 적용 자녀 수·흡연 여부·미국 거주 권역을 입력하면 건강보험에 청구된 개인 의료비(`charges`, USD)를 추정하는 파이썬 CLI다. 하나의 저장 모델로 청구액 조회, 흡연 조건 비교, 가상 예산 점검을 제공한다. 실제 보험료, 자기부담금, 의료비 견적 또는 의료 조언이 아니다.
