@@ -1,4 +1,4 @@
-"""Trusted-model loading, input validation, and inference for the local CLI."""
+"""Trusted-model loading, input validation, and inference for the local CLI. """
 import math
 from pathlib import Path
 
