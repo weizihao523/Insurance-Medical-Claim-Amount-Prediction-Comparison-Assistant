@@ -1,4 +1,4 @@
-"""Feature 2: predict two scenarios while changing only smoker."""
+"""Feature 2: predict two scenarios while changing only smoker. """
 from service import money, read_profile
 
 
